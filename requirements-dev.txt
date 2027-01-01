@@ -1,6 +1,6 @@
 -r requirements.txt
 
 pytest==9.2.0
-httpx2==2.16.2
-reportlab==5.1.0
-ruff==0.17.6
+httpx2==2.18.4
+reportlab==5.2.0
+ruff==0.17.8
